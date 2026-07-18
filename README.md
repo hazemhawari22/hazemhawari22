@@ -42,10 +42,10 @@ Saat ini, saya ingin menggabungkan kemampuan analitis, pengalaman kepemimpinan, 
 
 |                     |                                                                        |
 | ------------------- | ---------------------------------------------------------------------- |
-| 🎓 **Education**     | S.Mat. — Bachelor of Mathematics & Data Science, Universitas Andalas   |
+| 🎓 **Education**     | S.Si. — Bachelor of Science, Universitas Andalas   |
 | 🧭 **Specialization** | Analysis and Geometry                                                 |
 | 📍 **Location**      | Padang, Indonesia                                                     |
-| 💼 **Focus**         | Data Analytics · Banking · Business Development · Finance · Teaching  |
+| 💼 **Focus**         | Data Analytics · Business Development · Finance · Teaching  |
 | 🌐 **Portfolio**     | [hazemhawari22.github.io](https://hazemhawari22.github.io)            |
 
 ---
