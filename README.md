@@ -6,7 +6,7 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-hazemhawari22.github.io-7FB0D9?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=12161c)](https://hazemhawari22.github.io)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-hazemhawari22.github.io-7FB0D9?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=12161c)](https://hazemhawari22.github.io/Webportfolio/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-hazem--hawari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=12161c)](https://www.linkedin.com/in/hazem-hawari/)
 [![Gmail](https://img.shields.io/badge/EMAIL-hazemhawari22%40gmail.com-C9A24A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=12161c)](mailto:hazemhawari22@gmail.com)
 
