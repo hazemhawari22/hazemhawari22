@@ -46,7 +46,7 @@ Saat ini, saya ingin menggabungkan kemampuan analitis, pengalaman kepemimpinan, 
 | 🧭 **Specialization** | Analysis and Geometry                                                 |
 | 📍 **Location**      | Padang, Indonesia                                                     |
 | 💼 **Focus**         | Data Analytics · Business Development · Finance · Teaching  |
-| 🌐 **Portfolio**     | [hazemhawari22.github.io](https://hazemhawari22.github.io)            |
+| 🌐 **Portfolio**     | [https://hazemhawari22.github.io/Webportfolio/](https://hazemhawari22.github.io/Webportfolio/)            |
 
 ---
 
