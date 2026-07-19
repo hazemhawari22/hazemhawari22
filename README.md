@@ -151,7 +151,7 @@ $ git log --author=hazemhawari22 --stat --since="account creation"
 </tr>
 <tr>
 <td><sub>portfolio</sub></td>
-<td><a href="https://hazemhawari22.github.io">hazemhawari22.github.io</a></td>
+<td><a href="https://hazemhawari22.github.io/Webportfolio/">hazemhawari22.github.io</a></td>
 </tr>
 <tr>
 <td><sub>ask</sub></td>
